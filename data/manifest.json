@@ -4,6 +4,11 @@
       "name": "과학",
       "exam": "data/smxfy8dkszd/exam.json",
       "units": []
+    },
+    {
+      "name": "사회",
+      "exam": "data/smxfyjpsgl8/exam.json",
+      "units": []
     }
   ]
 }
