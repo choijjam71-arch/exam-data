@@ -1,1 +1,338 @@
-[]
+[
+  {
+    "type": "short",
+    "q": "직사각형 ABCD에서 두 대각선의 교점을 O라 하자. $\\angle ADB=28^\\circ$일 때, $\\angle AOB$의 크기를 구하시오. (단위: 도)",
+    "answers": [
+      "56",
+      "56°",
+      "56도"
+    ],
+    "image": "data/math2/img/q01.png",
+    "explanation": "직사각형의 두 대각선은 길이가 같고 서로 다른 것을 이등분하므로 OA=OD입니다. 따라서 삼각형 AOD는 이등변삼각형이어서 각 OAD도 28도이고, 삼각형 AOD의 한 외각인 각 AOB는 이웃하지 않은 두 내각의 합인 28도+28도=56도입니다."
+  },
+  {
+    "type": "short",
+    "q": "두 대각선의 길이가 각각 16cm, 12cm인 마름모 ABCD가 있다. 꼭짓점 A에서 변 BC에 내린 수선의 길이를 구하시오. (단위: cm, 소수 또는 분수로 답하시오)",
+    "answers": [
+      "9.6",
+      "9.6cm",
+      "48/5",
+      "48/5cm"
+    ],
+    "explanation": "마름모의 한 변은 두 대각선의 절반인 8cm, 6cm를 두 변으로 하는 직각삼각형의 빗변이므로 10cm입니다. 마름모의 넓이는 16×12÷2=96이고, 이는 (한 변)×(높이)=10×(높이)와 같으므로 높이는 9.6cm입니다."
+  },
+  {
+    "type": "mc",
+    "q": "평행사변형 ABCD가 직사각형이 되기 위한 조건으로 옳은 것은?",
+    "options": [
+      "두 대각선의 길이가 같다.",
+      "두 대각선이 서로 수직이다.",
+      "이웃하는 두 변의 길이가 같다.",
+      "두 대각선이 서로 다른 것을 이등분한다.",
+      "두 쌍의 대변이 각각 평행하다."
+    ],
+    "answer": 1,
+    "explanation": "평행사변형에서 두 대각선의 길이가 같으면 직사각형이 됩니다. 두 대각선이 수직이거나 이웃하는 두 변의 길이가 같으면 마름모가 되고, 나머지 두 조건은 평행사변형이 이미 가지고 있는 성질입니다."
+  },
+  {
+    "type": "short",
+    "q": "그림과 같이 $\\overline{AD}\\parallel\\overline{BC}$, $\\overline{AB}=\\overline{DC}$인 등변사다리꼴 ABCD에서 $\\overline{AD}=6$cm, $\\overline{BC}=12$cm, $\\angle B=60^\\circ$일 때, 이 사다리꼴의 둘레의 길이를 구하시오. (단위: cm)",
+    "answers": [
+      "30",
+      "30cm"
+    ],
+    "image": "data/math2/img/q04.png",
+    "explanation": "꼭짓점 A, D에서 BC에 수선을 내리면 양쪽에 생기는 밑변의 길이는 각각 (12-6)÷2=3cm입니다. 각 B가 60도인 직각삼각형에서 빗변 AB=3÷cos60도=6cm이므로 둘레는 6+6+6+12=30cm입니다."
+  },
+  {
+    "type": "short",
+    "q": "그림과 같이 넓이가 84cm²인 평행사변형 ABCD의 내부에 한 점 P가 있다. $\\triangle PAB=20\\text{cm}^2$, $\\triangle PDA=15\\text{cm}^2$일 때, $\\triangle PBC$의 넓이를 구하시오. (단위: cm²)",
+    "answers": [
+      "27",
+      "27cm²",
+      "27㎠",
+      "27cm2"
+    ],
+    "image": "data/math2/img/q05.png",
+    "explanation": "평행사변형 내부의 한 점 P에 대하여 △PAB+△PCD=△PBC+△PDA=(평행사변형 넓이)÷2=42입니다. 따라서 △PBC=42-15=27입니다."
+  },
+  {
+    "type": "short",
+    "q": "닮은 두 원뿔 A, B의 높이가 각각 6cm, 9cm이고 원뿔 A의 부피가 $40\\pi\\text{cm}^3$일 때, 원뿔 B의 부피를 구하시오. (단위: cm³)",
+    "answers": [
+      "135π",
+      "135π㎤",
+      "135πcm³",
+      "135pi",
+      "135πcm3"
+    ],
+    "explanation": "높이의 비가 6:9=2:3이므로 닮음비는 2:3이고, 부피의 비는 2³:3³=8:27입니다. 따라서 B의 부피는 40π×27÷8=135π입니다."
+  },
+  {
+    "type": "short",
+    "q": "닮은 두 평면도형의 닮음비가 3:5이고 넓이의 차가 $64\\text{cm}^2$일 때, 작은 도형의 넓이를 구하시오. (단위: cm²)",
+    "answers": [
+      "36",
+      "36cm²",
+      "36㎠",
+      "36cm2"
+    ],
+    "explanation": "닮음비가 3:5이면 넓이의 비는 9:25입니다. 넓이의 비의 차 16이 64에 해당하므로 비 1은 4이고, 작은 도형의 넓이는 9×4=36입니다."
+  },
+  {
+    "type": "mc",
+    "q": "축척이 $\\frac{1}{50000}$인 지도에서 6cm로 나타난 두 지점 사이의 실제 거리는?",
+    "options": [
+      "300m",
+      "1.5km",
+      "3km",
+      "30km",
+      "300km"
+    ],
+    "answer": 3,
+    "explanation": "실제 거리는 6×50000=300000cm이고, 이는 3000m, 즉 3km입니다."
+  },
+  {
+    "type": "mc",
+    "q": "반지름의 길이의 비가 2:3인 두 구가 있다. 큰 구의 겉넓이가 $144\\pi\\text{cm}^2$일 때, 작은 구의 겉넓이는?",
+    "options": [
+      "$16\\pi\\text{cm}^2$",
+      "$32\\pi\\text{cm}^2$",
+      "$48\\pi\\text{cm}^2$",
+      "$64\\pi\\text{cm}^2$",
+      "$96\\pi\\text{cm}^2$"
+    ],
+    "answer": 4,
+    "explanation": "두 구는 닮은 도형이고 닮음비가 2:3이므로 겉넓이의 비는 4:9입니다. 작은 구의 겉넓이는 144π×4÷9=64π입니다."
+  },
+  {
+    "type": "short",
+    "q": "그림과 같이 $\\angle A=90^\\circ$인 직각삼각형 ABC에서 $\\overline{AD}\\perp\\overline{BC}$이고 $\\overline{AB}=15$cm, $\\overline{AC}=20$cm, $\\overline{BC}=25$cm이다. $\\overline{BD}=x$cm, $\\overline{AD}=y$cm일 때, $x+y$의 값을 구하시오.",
+    "answers": [
+      "21"
+    ],
+    "image": "data/math2/img/q10.png",
+    "explanation": "△ABC∽△DBA(AA 닮음)이므로 AB²=BD×BC에서 225=25x, x=9입니다. 또 삼각형의 넓이를 두 가지로 나타내면 15×20=25×y이므로 y=12이고, x+y=21입니다."
+  },
+  {
+    "type": "short",
+    "q": "그림과 같은 $\\triangle ABC$에서 $\\angle ADE=\\angle ACB$이고 $\\overline{AD}=4$cm, $\\overline{DB}=5$cm, $\\overline{AE}=3$cm일 때, $\\overline{EC}$의 길이를 구하시오. (단위: cm)",
+    "answers": [
+      "9",
+      "9cm"
+    ],
+    "image": "data/math2/img/q11.png",
+    "explanation": "△ADE∽△ACB(AA 닮음)이므로 AD:AC=AE:AB입니다. AB=9cm이므로 4:AC=3:9에서 AC=12cm이고, EC=AC-AE=12-3=9cm입니다."
+  },
+  {
+    "type": "short",
+    "q": "그림과 같이 평행사변형 ABCD에서 $\\overline{AB}=8$cm이고, 변 BC의 중점을 M이라 하자. 선분 AM의 연장선과 변 DC의 연장선이 만나는 점을 E라 할 때, $\\overline{DE}$의 길이를 구하시오. (단위: cm)",
+    "answers": [
+      "16",
+      "16cm"
+    ],
+    "image": "data/math2/img/q12.png",
+    "explanation": "△ABM과 △ECM에서 BM=CM, ∠AMB=∠EMC(맞꼭지각), AB∥CE이므로 ∠ABM=∠ECM(엇각)입니다. 따라서 합동이고 CE=AB=8cm이므로 DE=DC+CE=8+8=16cm입니다."
+  },
+  {
+    "type": "short",
+    "q": "그림과 같이 $\\overline{AB}=6$cm, $\\overline{BC}=8$cm인 직사각형 ABCD를 꼭짓점 A와 C가 겹치도록 선분 EF를 접는 선으로 하여 접었다. $\\overline{EF}$의 길이를 구하시오. (단위: cm, 소수 또는 분수로 답하시오)",
+    "answers": [
+      "15/2",
+      "7.5",
+      "15/2cm",
+      "7.5cm"
+    ],
+    "image": "data/math2/img/q13.png",
+    "explanation": "AC=10cm이고 접는 선 EF는 AC의 수직이등분선이므로 AC와의 교점 O에 대해 CO=5cm입니다. △COE∽△CBA(AA 닮음)이므로 OE:AB=CO:CB에서 OE=6×5÷8=15/4cm입니다. OE=OF이므로 EF=2×15/4=15/2cm입니다."
+  },
+  {
+    "type": "mc",
+    "q": "그림과 같은 $\\triangle ABC$에서 $\\overline{DE}\\parallel\\overline{BC}$이고 $\\overline{AD}=6$cm, $\\overline{DB}=4$cm, $\\overline{DE}=9$cm일 때, $x$의 값은?",
+    "options": [
+      "12",
+      "13.5",
+      "15",
+      "16",
+      "18"
+    ],
+    "answer": 3,
+    "image": "data/math2/img/q14.png",
+    "explanation": "DE∥BC이므로 AD:AB=DE:BC입니다. AB=6+4=10cm이므로 6:10=9:x에서 x=15입니다."
+  },
+  {
+    "type": "short",
+    "q": "그림과 같이 $\\overline{AD}\\parallel\\overline{EF}\\parallel\\overline{BC}$인 사다리꼴 ABCD에서 $\\overline{AD}=8$cm, $\\overline{BC}=14$cm, $\\overline{AE}=3$cm, $\\overline{EB}=6$cm일 때, $\\overline{EF}$의 길이를 구하시오. (단위: cm)",
+    "answers": [
+      "10",
+      "10cm"
+    ],
+    "image": "data/math2/img/q15.png",
+    "explanation": "점 A를 지나 DC에 평행한 선을 그어 EF, BC와 만나는 점을 각각 G, H라 하면 GF=8, HC=8이고 BH=6입니다. EG:BH=AE:AB=3:9이므로 EG=2이고 EF=2+8=10cm입니다."
+  },
+  {
+    "type": "mc",
+    "q": "$\\triangle ABC$에서 $\\overline{AB}=9$cm, $\\overline{AC}=6$cm, $\\overline{BC}=10$cm이고 $\\angle A$의 이등분선이 변 BC와 만나는 점을 D라 할 때, $\\overline{BD}$의 길이는?",
+    "options": [
+      "4cm",
+      "5cm",
+      "6cm",
+      "7cm",
+      "8cm"
+    ],
+    "answer": 3,
+    "explanation": "각의 이등분선의 성질에 의해 BD:DC=AB:AC=9:6=3:2입니다. 따라서 BD=10×3/5=6cm입니다."
+  },
+  {
+    "type": "short",
+    "q": "$\\triangle ABC$의 세 변의 중점을 연결하여 만든 삼각형의 둘레의 길이가 21cm일 때, $\\triangle ABC$의 둘레의 길이를 구하시오. (단위: cm)",
+    "answers": [
+      "42",
+      "42cm"
+    ],
+    "explanation": "삼각형의 두 변의 중점을 연결한 선분은 나머지 한 변과 평행하고 길이가 그 절반입니다. 따라서 중점을 연결한 삼각형의 둘레는 원래 삼각형 둘레의 절반이므로 21×2=42cm입니다."
+  },
+  {
+    "type": "short",
+    "q": "그림과 같이 $l\\parallel m\\parallel n$일 때, $x$의 값을 구하시오. (단위: cm)",
+    "answers": [
+      "15",
+      "15cm"
+    ],
+    "image": "data/math2/img/q18.png",
+    "explanation": "평행한 세 직선이 두 직선과 만날 때 대응하는 선분의 길이의 비는 같으므로 4:6=10:x입니다. 따라서 4x=60, x=15입니다."
+  },
+  {
+    "type": "mc",
+    "q": "점 G가 $\\triangle ABC$의 무게중심이고 중선 $\\overline{AD}=18$cm일 때, $\\overline{AG}$의 길이는?",
+    "options": [
+      "6cm",
+      "9cm",
+      "12cm",
+      "13.5cm",
+      "15cm"
+    ],
+    "answer": 3,
+    "explanation": "무게중심은 중선을 꼭짓점으로부터 2:1로 나누므로 AG=18×2/3=12cm입니다."
+  },
+  {
+    "type": "short",
+    "q": "넓이가 $72\\text{cm}^2$인 $\\triangle ABC$에서 변 BC, AB의 중점을 각각 D, E라 하고 두 선분 AD, CE의 교점을 G라 할 때, 사각형 BDGE의 넓이를 구하시오. (단위: cm²)",
+    "answers": [
+      "24",
+      "24cm²",
+      "24㎠",
+      "24cm2"
+    ],
+    "explanation": "G는 △ABC의 무게중심이므로 △GBD=△GBE=△ABC의 1/6=12입니다. 사각형 BDGE=△GBD+△GBE=12+12=24입니다."
+  },
+  {
+    "type": "short",
+    "q": "그림과 같이 평행사변형 ABCD의 두 대각선의 교점을 O, 변 BC의 중점을 M, 선분 AM과 BD의 교점을 P라 하자. $\\overline{BD}=21$cm일 때, $\\overline{PD}$의 길이를 구하시오. (단위: cm)",
+    "answers": [
+      "14",
+      "14cm"
+    ],
+    "image": "data/math2/img/q21.png",
+    "explanation": "P는 △ABC의 두 중선 AM, BO의 교점이므로 무게중심입니다. BO=21÷2=10.5cm이고 BP=BO×2/3=7cm이므로 PD=21-7=14cm입니다."
+  },
+  {
+    "type": "mc",
+    "q": "가로, 세로, 높이가 각각 3cm, 4cm, 12cm인 직육면체의 대각선의 길이는?",
+    "options": [
+      "11cm",
+      "12cm",
+      "13cm",
+      "14cm",
+      "15cm"
+    ],
+    "answer": 3,
+    "explanation": "직육면체의 대각선의 길이는 √(3²+4²+12²)=√169=13cm입니다."
+  },
+  {
+    "type": "mc",
+    "q": "세 변의 길이가 다음과 같은 삼각형 중 직각삼각형인 것은?",
+    "options": [
+      "4cm, 5cm, 6cm",
+      "6cm, 8cm, 11cm",
+      "7cm, 24cm, 25cm",
+      "8cm, 12cm, 15cm",
+      "9cm, 12cm, 16cm"
+    ],
+    "answer": 3,
+    "explanation": "가장 긴 변의 길이의 제곱이 나머지 두 변의 길이의 제곱의 합과 같아야 직각삼각형입니다. 7²+24²=49+576=625=25²이므로 7cm, 24cm, 25cm인 삼각형만 직각삼각형입니다."
+  },
+  {
+    "type": "short",
+    "q": "$\\overline{AB}=\\overline{AC}=13$cm, $\\overline{BC}=10$cm인 이등변삼각형 ABC의 넓이를 구하시오. (단위: cm²)",
+    "answers": [
+      "60",
+      "60cm²",
+      "60㎠",
+      "60cm2"
+    ],
+    "explanation": "꼭짓점 A에서 BC에 내린 수선의 발은 BC의 중점이므로 밑변의 절반은 5cm입니다. 높이는 √(13²-5²)=12cm이고 넓이는 10×12÷2=60입니다."
+  },
+  {
+    "type": "mc",
+    "q": "좌표평면 위의 두 점 A(-2, 1), B(4, 9) 사이의 거리는?",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "12",
+      "14"
+    ],
+    "answer": 3,
+    "explanation": "두 점 사이의 가로 거리는 6, 세로 거리는 8이므로 피타고라스 정리에 의해 AB=√(6²+8²)=10입니다."
+  },
+  {
+    "type": "short",
+    "q": "그림과 같이 $\\angle A=90^\\circ$, $\\overline{AB}=6$cm, $\\overline{AC}=8$cm인 직각삼각형 ABC의 세 변을 각각 지름으로 하는 반원을 그렸다. 색칠한 부분의 넓이를 구하시오. (단위: cm²)",
+    "answers": [
+      "24",
+      "24cm²",
+      "24㎠",
+      "24cm2"
+    ],
+    "image": "data/math2/img/q26.png",
+    "explanation": "AB, AC를 지름으로 하는 두 반원의 넓이의 합은 BC를 지름으로 하는 반원의 넓이와 같습니다(피타고라스 정리). 따라서 색칠한 부분(초승달 모양 두 개)의 넓이는 직각삼각형 ABC의 넓이 6×8÷2=24입니다."
+  },
+  {
+    "type": "short",
+    "q": "한 개의 주사위를 두 번 던져 나온 눈의 수를 차례로 a, b라 할 때, a와 b의 곱이 12 이하일 확률을 기약분수로 구하시오.",
+    "answers": [
+      "23/36"
+    ],
+    "explanation": "모든 경우의 수는 36가지입니다. a=1, 2일 때 각각 6가지, a=3일 때 4가지, a=4일 때 3가지, a=5, 6일 때 각각 2가지이므로 곱이 12 이하인 경우는 6+6+4+3+2+2=23가지이고 확률은 23/36입니다."
+  },
+  {
+    "type": "short",
+    "q": "0, 1, 2, 3, 4, 5가 각각 하나씩 적힌 6장의 카드에서 2장을 뽑아 두 자리 자연수를 만들 때, 그 수가 3의 배수일 확률을 기약분수로 구하시오.",
+    "answers": [
+      "9/25"
+    ],
+    "explanation": "십의 자리에 0이 올 수 없으므로 만들 수 있는 두 자리 자연수는 5×5=25개입니다. 각 자리 수의 합이 3의 배수인 경우는 30, 12, 21, 15, 51, 24, 42, 45, 54의 9개이므로 확률은 9/25입니다."
+  },
+  {
+    "type": "short",
+    "q": "두 사격 선수 A, B가 한 발씩 쏠 때 목표물을 맞힐 확률이 각각 3/4, 2/3이다. 두 선수가 한 발씩 쏠 때, 적어도 한 명은 목표물을 맞힐 확률을 기약분수로 구하시오.",
+    "answers": [
+      "11/12"
+    ],
+    "explanation": "적어도 한 명이 맞힐 확률은 1-(두 사람 모두 못 맞힐 확률)입니다. 못 맞힐 확률은 각각 1/4, 1/3이므로 1-(1/4×1/3)=1-1/12=11/12입니다."
+  },
+  {
+    "type": "mc",
+    "q": "부모님 2명과 자녀 3명이 한 줄로 설 때, 부모님끼리 이웃하여 서는 경우의 수는?",
+    "options": [
+      "24",
+      "48",
+      "72",
+      "96",
+      "120"
+    ],
+    "answer": 2,
+    "explanation": "부모님 2명을 한 묶음으로 보면 4명을 한 줄로 세우는 경우의 수는 4!=24가지이고, 묶음 안에서 부모님이 자리를 바꾸는 경우가 2가지이므로 24×2=48가지입니다."
+  }
+]
