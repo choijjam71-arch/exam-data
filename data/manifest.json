@@ -24,6 +24,11 @@
       "name": "역사",
       "exam": "data/smxg33xmau3/exam.json",
       "units": []
+    },
+    {
+      "name": "영어",
+      "exam": "data/smxg34w2272/exam.json",
+      "units": []
     }
   ]
 }
