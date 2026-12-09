@@ -1,3 +1,9 @@
 {
-  "subjects": []
+  "subjects": [
+    {
+      "name": "국어",
+      "exam": "data/smxfx4i41pu/exam.json",
+      "units": []
+    }
+  ]
 }
