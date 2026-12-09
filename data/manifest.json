@@ -4,6 +4,11 @@
       "name": "사회",
       "exam": "data/smxfyjpsgl8/exam.json",
       "units": []
+    },
+    {
+      "name": "국어",
+      "exam": "data/smxg31etegb/exam.json",
+      "units": []
     }
   ]
 }
