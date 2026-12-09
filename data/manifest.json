@@ -1,3 +1,9 @@
 {
-  "subjects": []
+  "subjects": [
+    {
+      "name": "과학",
+      "exam": "data/smxfy8dkszd/exam.json",
+      "units": []
+    }
+  ]
 }
