@@ -24,6 +24,11 @@
       "name": "영어",
       "exam": "data/smxg34w2272/exam.json",
       "units": []
+    },
+    {
+      "name": "사회",
+      "exam": "data/smxg35q1a9r/exam.json",
+      "units": []
     }
   ]
 }
