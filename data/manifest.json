@@ -4,6 +4,11 @@
       "name": "사회",
       "exam": "data/smxfyjpsgl8/exam.json",
       "units": []
+    },
+    {
+      "name": "수학",
+      "exam": "data/smxg0coj2hv/exam.json",
+      "units": []
     }
   ]
 }
