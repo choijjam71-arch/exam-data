@@ -9,11 +9,6 @@
       "name": "수학",
       "exam": "data/smxfzwa2789/exam.json",
       "units": []
-    },
-    {
-      "name": "테스트",
-      "exam": "data/smxg0615fok/exam.json",
-      "units": []
     }
   ]
 }
