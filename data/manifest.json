@@ -19,6 +19,11 @@
       "name": "과학",
       "exam": "data/smxg3380qwm/exam.json",
       "units": []
+    },
+    {
+      "name": "역사",
+      "exam": "data/smxg33xmau3/exam.json",
+      "units": []
     }
   ]
 }
