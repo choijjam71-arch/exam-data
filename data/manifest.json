@@ -9,6 +9,11 @@
       "name": "국어",
       "exam": "data/smxg31etegb/exam.json",
       "units": []
+    },
+    {
+      "name": "수학",
+      "exam": "data/smxg32hw00v/exam.json",
+      "units": []
     }
   ]
 }
