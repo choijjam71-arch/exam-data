@@ -14,6 +14,11 @@
       "name": "과학",
       "exam": "data/science/exam.json",
       "units": []
+    },
+    {
+      "name": "영어",
+      "exam": "data/english/exam.json",
+      "units": []
     }
   ]
 }
