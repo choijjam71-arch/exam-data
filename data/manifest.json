@@ -1,11 +1,6 @@
 {
   "subjects": [
     {
-      "name": "국어",
-      "exam": "data/korean/exam.json",
-      "units": []
-    },
-    {
       "name": "과학",
       "exam": "data/science/exam.json",
       "units": []
