@@ -1,3 +1,9 @@
 {
-  "subjects": []
+  "subjects": [
+    {
+      "name": "수학",
+      "exam": "data/smxhaal4jhn/exam.json",
+      "units": []
+    }
+  ]
 }
