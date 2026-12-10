@@ -1,1 +1,362 @@
-[]
+[
+  {
+    "type": "mc",
+    "q": "영영풀이와 단어의 연결이 옳지 않은 것은?",
+    "options": [
+      "monitor – to watch or check for a special purpose",
+      "preserve – to make sure that something is kept",
+      "explore – to travel to or around an area in order to learn about it",
+      "species – a piece of equipment for catching animals",
+      "illegal – not allowed by the law"
+    ],
+    "answer": 4,
+    "explanation": "species는 동식물의 종을 뜻한다. 동물을 잡는 장비는 trap이다."
+  },
+  {
+    "type": "mc",
+    "q": "빈칸 (A)~(C)에 들어갈 말로 알맞은 것은?\n• We should make an (A) to protect the environment.\n• It is (B) to hunt these animals.\n• Tigers are a (C) of big cats.",
+    "options": [
+      "effort / illegal / species",
+      "illegal / effort / species",
+      "effort / species / illegal",
+      "species / effort / illegal",
+      "illegal / species / effort"
+    ],
+    "answer": 1,
+    "explanation": "make an effort, be illegal to, a species of의 표현이 알맞다."
+  },
+  {
+    "type": "mc",
+    "q": "두 단어의 관계가 나머지와 다른 것은?",
+    "options": [
+      "book ≒ reserve",
+      "preserve ≒ protect",
+      "dynamic ↔ unchanging",
+      "illegal ↔ legal",
+      "control ≒ allow"
+    ],
+    "answer": 5,
+    "explanation": "control은 제한하다·통제하다라는 뜻으로 allow와 유의어가 아니다."
+  },
+  {
+    "type": "mc",
+    "q": "어법상 옳은 문장은?",
+    "options": [
+      "They made us to wait outside.",
+      "I let my brother borrows my bike.",
+      "The movie made her laugh loudly.",
+      "She let her children to eat candy.",
+      "The manager had the staff finishing the report."
+    ],
+    "answer": 3,
+    "explanation": "사역동사 make, let, have 뒤에는 목적어+동사원형이 온다."
+  },
+  {
+    "type": "mc",
+    "q": "다음 문장의 해석으로 가장 알맞은 것은?\nMom had me wash the dog.",
+    "options": [
+      "엄마는 나에게 개를 씻어 주셨다.",
+      "엄마는 내가 개를 씻도록 허락하셨다.",
+      "엄마는 내가 개를 씻게 하셨다.",
+      "엄마는 개가 나를 씻게 하셨다.",
+      "엄마는 개를 씻는 나를 도와주셨다."
+    ],
+    "answer": 3,
+    "explanation": "have+목적어+동사원형은 목적어가 ~하게 하다라는 의미이다."
+  },
+  {
+    "type": "mc",
+    "q": "빈칸 (A)~(C)에 들어갈 말이 순서대로 짝지어진 것은?\n• It is dangerous (A) swim here.\n• It was foolish (B) you to say so.\n• It will be easy (C) her to solve the quiz.",
+    "options": [
+      "to – of – for",
+      "of – to – for",
+      "for – of – to",
+      "to – for – of",
+      "for – to – of"
+    ],
+    "answer": 1,
+    "explanation": "dangerous 뒤에는 to, 사람의 성격을 나타내는 foolish 뒤에는 of, easy 뒤에는 for를 쓴다."
+  },
+  {
+    "type": "mc",
+    "q": "문장 전환이 옳지 않은 것은?",
+    "options": [
+      "To cook spaghetti is easy. = It is easy to cook spaghetti.",
+      "To exercise regularly is good. = It is good to exercise regularly.",
+      "To solve the problem is not difficult. = It is not difficult solve the problem.",
+      "To walk on the glacier is exciting. = It is exciting to walk on the glacier.",
+      "To play the piano with you was fun. = It was fun to play the piano with you."
+    ],
+    "answer": 3,
+    "explanation": "가주어 It 구문의 진주어는 to부정사이므로 to solve가 되어야 한다."
+  },
+  {
+    "type": "mc",
+    "q": "밑줄 친 ①~⑤ 중 어법상 틀린 것은?\nMy family visited a national park last summer. ① It was exciting to walk on the icy trail. ② Dad let us take pictures of the wild animals. ③ Because of the heavy rain, we couldn't stay long. ④ The guide made everyone to carry their trash. ⑤ It is important for visitors to follow the rules.",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 4,
+    "explanation": "make는 사역동사이므로 made everyone carry가 되어야 한다."
+  },
+  {
+    "type": "mc",
+    "q": "다음 글의 내용과 일치하지 않는 것은?\nTorres del Paine National Park in Chile is famous for its dynamic weather. You can experience four seasons in one day. The park is making efforts to preserve its natural beauty. First, it controls the number of visitors, so they should book to enter the park. Second, only some trails are open to visitors for hiking. Third, visitors must take their trash with them when they leave. Also, the hotels do not use plastic and only use eco-friendly products.",
+    "options": [
+      "이 공원은 칠레에 있다.",
+      "공원은 방문객 수를 통제한다.",
+      "모든 산책로가 하이킹을 위해 개방되어 있다.",
+      "방문객은 떠날 때 쓰레기를 가지고 가야 한다.",
+      "공원 안 호텔은 플라스틱을 사용하지 않는다."
+    ],
+    "answer": 3,
+    "explanation": "일부 산책로만 하이킹을 위해 개방되어 있다."
+  },
+  {
+    "type": "mc",
+    "q": "다음 글의 (A)~(D)에서 어법상 알맞은 것끼리 짝지어진 것은?\nHowever, the Big Five are (A)[in danger / in effort] because of too much (B)[hunting / hunt]. To protect them, the park (C)[is / has been] a \"no-hunting\" area from the start. These days, drones and helicopters (D)[use / are used] to monitor hunting activities.",
+    "options": [
+      "in danger / hunting / has been / are used",
+      "in danger / hunt / has been / use",
+      "in effort / hunting / is / are used",
+      "in danger / hunting / is / use",
+      "in effort / hunt / has been / are used"
+    ],
+    "answer": 1,
+    "explanation": "in danger, hunting, has been, are used가 문맥과 문법에 맞다."
+  },
+  {
+    "type": "mc",
+    "q": "밑줄 친 현재완료의 의미가 나머지와 다른 것은?",
+    "options": [
+      "Have you ever seen a baobab tree?",
+      "I have visited the glacier twice.",
+      "The park has been a no-hunting area from the start.",
+      "Have you heard about the Big Five?",
+      "She has never seen a leopard."
+    ],
+    "answer": 3,
+    "explanation": "③은 과거부터 현재까지의 상태가 이어지는 계속이고, 나머지는 경험을 나타낸다."
+  },
+  {
+    "type": "mc",
+    "q": "밑줄 친 which의 쓰임이 아래 문장과 같은 것은?\nIf you are lucky, you can see rhinos which are sleeping under baobab trees.",
+    "options": [
+      "Show me the picture which you took.",
+      "I like the song which you are singing.",
+      "The bird which lives in the tree is a sparrow.",
+      "This is the laptop which my grandmother bought.",
+      "The movie which we watched was interesting."
+    ],
+    "answer": 3,
+    "explanation": "본문의 which는 관계절에서 주어 역할을 하는 주격 관계대명사이다. ③도 주격이다."
+  },
+  {
+    "type": "mc",
+    "q": "다음 글을 읽고 물음에 답하시오. [13~14]\nGalápagos National Park is one of the greatest natural treasures in the world. ① It is Ecuador's first national park. ② It is made up of 13 large islands, 17 small islands, and 40 rocks. The park is famous for its giant tortoises, colorful birds, and clear blue waters. ③ It has special plants and animals that you can't find anywhere else. Charles Darwin visited the islands in the 1830s. His studies helped him create the idea of evolution. ④ It explains how animals change to fit their surroundings over time. Today, the park is carefully monitored and managed, and ⑤ it also attracts visitors who want to see its wildlife.\n밑줄 친 ①~⑤ 중 가리키는 대상이 나머지와 다른 것은?",
+    "options": [
+      "①",
+      "②",
+      "③",
+      "④",
+      "⑤"
+    ],
+    "answer": 4,
+    "explanation": "④의 It은 앞 문장의 evolution(진화론)을 가리키며, 나머지는 Galápagos National Park를 가리킨다."
+  },
+  {
+    "type": "mc",
+    "q": "윗글을 읽고 답할 수 없는 질문은? [13~14 지문]",
+    "options": [
+      "Where is Galápagos National Park?",
+      "What is Galápagos National Park famous for?",
+      "How many animal species are there in Galápagos National Park?",
+      "When did Charles Darwin visit the Galápagos?",
+      "Why do people visit Galápagos National Park today?"
+    ],
+    "answer": 3,
+    "explanation": "글에는 갈라파고스 국립공원의 동물 종 수가 제시되어 있지 않다."
+  },
+  {
+    "type": "mc",
+    "q": "빈칸 (A)~(C)에 들어갈 말로 알맞은 것은?\n• I had to (A) to catch the bus this morning.\n• The cat walked (B) across the hall.\n• He answered all the questions (C).",
+    "options": [
+      "rush / silently / honestly",
+      "knock / silently / honestly",
+      "rush / honestly / silently",
+      "return / honestly / silently",
+      "knock / honestly / rush"
+    ],
+    "answer": 1,
+    "explanation": "버스를 타기 위해 서두르다(rush), 조용히(silently), 정직하게(honestly)가 알맞다."
+  },
+  {
+    "type": "mc",
+    "q": "빈칸 (A)~(C)에 들어갈 말이 순서대로 짝지어진 것은?\n• I will call you (A) I get home.\n• The cake is (B) chocolate.\n• A cat (C) from behind the curtains.",
+    "options": [
+      "as soon as – covered with – popped out",
+      "as soon as – covered by – pop out",
+      "as well as – covered with – popped out",
+      "as soon as – covered with – used up",
+      "as much as – covering with – popped out"
+    ],
+    "answer": 1,
+    "explanation": "as soon as, covered with, popped out이 문장에 알맞다."
+  },
+  {
+    "type": "mc",
+    "q": "괄호 안의 말을 바르게 배열했을 때 네 번째에 오는 단어는?\n나는 배울 새로운 것을 원한다. → (to / I / learn / new / something / want)",
+    "options": [
+      "something",
+      "new",
+      "to",
+      "learn",
+      "want"
+    ],
+    "answer": 2,
+    "explanation": "I(1) want(2) something(3) new(4) to(5) learn(6)이므로 네 번째는 new이다."
+  },
+  {
+    "type": "mc",
+    "q": "어법상 틀린 문장은?",
+    "options": [
+      "The woman which he met yesterday knew Sam.",
+      "Isabella is the singer whom he loves.",
+      "The movie which we watched last night was interesting.",
+      "This is the computer game that Zoe enjoys.",
+      "I like the song which you are singing."
+    ],
+    "answer": 1,
+    "explanation": "선행사가 사람인 The woman이므로 which 대신 whom 또는 who를 써야 한다."
+  },
+  {
+    "type": "mc",
+    "q": "다음 두 문장을 한 문장으로 바르게 합친 것은?\nThe man was our English teacher. We met him in the library.",
+    "options": [
+      "The man whom we met him in the library was our English teacher.",
+      "The man whom we met in the library was our English teacher.",
+      "The man which we met in the library was our English teacher.",
+      "The man whom met we in the library was our English teacher.",
+      "The man whom we met in the library were our English teacher."
+    ],
+    "answer": 2,
+    "explanation": "목적격 관계대명사절에는 목적어 him을 다시 쓰지 않으며, 선행사가 사람이므로 whom을 쓴다."
+  },
+  {
+    "type": "mc",
+    "q": "\"내가 만든 사과파이들은 아직 따뜻하다.\"를 영어로 바르게 옮긴 것은?",
+    "options": [
+      "The apple pies that I made them are still warm.",
+      "The apple pies that I made are still warm.",
+      "The apple pies who I made are still warm.",
+      "The apple pies what I made are still warm.",
+      "The apple pies that made I are still warm."
+    ],
+    "answer": 2,
+    "explanation": "목적격 관계대명사절에서는 목적어 them을 쓰지 않는다. 사물 선행사에는 that을 쓸 수 있다."
+  },
+  {
+    "type": "mc",
+    "q": "다음 글의 내용과 일치하지 않는 것은?\nA boy named Angus lived in a small village in Scotland. His father owned a small sock store, but many villagers started buying socks from a big department store. One cold winter morning, Angus made socks for the sparrows because their feet were cold. He didn't realize that he used up all the wool. The next day, the sparrows wore socks with red stripes. When people saw them, they hurried to the department store, but they couldn't find the same socks anywhere.",
+    "options": [
+      "Angus는 스코틀랜드의 작은 마을에 살았다.",
+      "Angus의 아버지는 양말 가게를 가지고 있었다.",
+      "사람들은 참새 양말을 사려고 양말 가게로 서둘러 갔다.",
+      "Angus는 털실을 모두 써 버렸다는 것을 알지 못했다.",
+      "사람들은 같은 양말을 어디에서도 찾을 수 없었다."
+    ],
+    "answer": 3,
+    "explanation": "사람들은 양말 가게가 아니라 백화점으로 서둘러 갔다."
+  },
+  {
+    "type": "mc",
+    "q": "다음 (A)~(D)를 이야기 순서대로 배열한 것은?\n(A) 사람들이 참새들의 양말을 보고 백화점으로 서둘러 갔지만 같은 양말을 찾지 못했다.\n(B) Angus가 참새들을 위해 양말을 만들다가 털실을 모두 써 버렸다.\n(C) 참새들이 양말 가게로 날아가 양말을 탁자 위에 쌓아 두었다.\n(D) 가게는 손님들로 붐볐고, 아버지는 Angus의 친절한 마음이 큰 선물로 돌아왔다고 말했다.",
+    "options": [
+      "(A)–(B)–(C)–(D)",
+      "(B)–(A)–(C)–(D)",
+      "(B)–(C)–(A)–(D)",
+      "(A)–(C)–(B)–(D)",
+      "(C)–(B)–(A)–(D)"
+    ],
+    "answer": 2,
+    "explanation": "털실을 모두 써서 양말을 만듦 → 사람들이 백화점으로 감 → 참새들이 양말을 돌려줌 → 가게가 붐비는 순서이다."
+  },
+  {
+    "type": "mc",
+    "q": "다음 글의 내용과 가장 어울리는 속담은?\nA lion caught a little mouse. The mouse begged, \"Please let me go! I will repay your kindness someday.\" The lion let the mouse go. A few days later, the lion was caught in a hunter's net. The mouse chewed through the ropes with his sharp teeth, and the lion was free.",
+    "options": [
+      "Walls have ears.",
+      "Blood is thicker than water.",
+      "Don't cry over spilt milk.",
+      "The early bird catches the worm.",
+      "One good turn deserves another."
+    ],
+    "answer": 5,
+    "explanation": "One good turn deserves another는 좋은 일은 좋은 일로 돌아온다는 뜻이다."
+  },
+  {
+    "type": "mc",
+    "q": "다음 글의 내용과 일치하지 않는 것은?\nThe Nikon Comedy Wildlife Photography Awards is an international contest that uses humor to inspire people to care for nature. It began in 2015 in a small office near Mount Meru in Tanzania. Novice and professional photographers can submit up to 10 photos in different categories, and participation is free. The top prize of 2024 went to an Italian photographer for his photo of a red squirrel squeezing into a tree trunk.",
+    "options": [
+      "이 대회는 2015년에 시작되었다.",
+      "유머를 이용해 사람들이 자연에 관심을 갖도록 한다.",
+      "사진은 최대 10장까지 제출할 수 있다.",
+      "참가하려면 참가비를 내야 한다.",
+      "2024년 대상은 이탈리아 사진작가에게 돌아갔다."
+    ],
+    "answer": 4,
+    "explanation": "참가비는 무료이다."
+  },
+  {
+    "type": "short",
+    "q": "다음 문장에서 어법상 어색한 부분을 찾아 바르게 고쳐 쓰시오. (2점씩)\n(1) They let him playing computer games.\n(2) Grandmother let us eating ice cream.",
+    "answers": [
+      "(1) playing → play",
+      "(2) eating → eat"
+    ],
+    "explanation": "사역동사 let 뒤에는 목적어+동사원형이 온다."
+  },
+  {
+    "type": "short",
+    "q": "괄호 안의 말을 활용하여 우리말을 영어로 쓰시오.\n(1) 너에게 내 새로운 드레스를 보여 줄게. (let, see, new dress)\n(2) 뉴욕으로 여행을 가는 것은 신났다. (It, exciting, travel to New York)",
+    "answers": [
+      "(1) I will let you see my new dress.",
+      "(2) It was exciting to travel to New York."
+    ],
+    "explanation": "let+목적어+동사원형, It is/was+형용사+to부정사 구문을 활용한다."
+  },
+  {
+    "type": "short",
+    "q": "괄호 안의 표현을 바르게 배열하여 문장을 완성하시오.\n(1) Did you (anything / strange / see)?\n(2) There (dangerous / nothing / is) under the bed.\n(3) Peter is (who / a friend / I) can trust.",
+    "answers": [
+      "(1) see anything strange",
+      "(2) is nothing dangerous",
+      "(3) a friend who I"
+    ],
+    "explanation": "완성 문장은 Did you see anything strange? / There is nothing dangerous under the bed. / Peter is a friend who I can trust.이다."
+  },
+  {
+    "type": "short",
+    "q": "관계대명사를 이용하여 다음 두 문장을 한 문장으로 쓰시오. (단, that은 사용하지 말 것)\n(1) The dog was very cute. I saw it in the park.\n(2) The people are very kind. I work with them.",
+    "answers": [
+      "(1) The dog which I saw in the park was very cute.",
+      "(2) The people whom I work with are very kind. (또는 The people with whom I work are very kind.)"
+    ],
+    "explanation": "선행사가 사물일 때 which, 사람일 때 who/whom을 사용할 수 있다. 목적격 관계대명사는 전치사 뒤에 오거나 생략할 수 있다."
+  },
+  {
+    "type": "short",
+    "q": "Torres del Paine National Park가 자연의 아름다움을 보존하기 위해 하고 있는 노력을 두 가지 우리말로 쓰시오.",
+    "answers": [
+      "방문객 수를 통제하여 예약해야 입장할 수 있게 한다.",
+      "일부 산책로만 방문객에게 개방한다.",
+      "방문객이 떠날 때 쓰레기를 가지고 가게 한다.",
+      "호텔에서 플라스틱을 쓰지 않고 친환경 제품만 사용한다."
+    ],
+    "explanation": "제시된 네 가지 노력 중 두 가지를 쓰면 정답이다."
+  }
+]
