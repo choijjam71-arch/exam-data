@@ -9,6 +9,11 @@
       "name": "사회",
       "exam": "data/social/exam.json",
       "units": []
+    },
+    {
+      "name": "과학",
+      "exam": "data/science/exam.json",
+      "units": []
     }
   ]
 }
