@@ -10,7 +10,7 @@
       "$\\overline{AC}=\\overline{BD}$"
     ],
     "answer": 5,
-    "explanation": "평행사변형에서 두 대각선의 길이가 같으면 직사각형이 됩니다. $\\overline{AC}\\perp\\overline{BD}$ 와 $\\overline{AB}=\\overline{BC}$ 는 마름모가 되는 조건이고, 나머지는 평행사변형이면 항상 성립합니다."
+    "explanation": "평행사변형에서 두 대각선의 길이가 같으면 직사각형이 됩니다. 나머지 조건 중 일부는 마름모가 되는 조건이고, 나머지는 평행사변형이면 항상 성립합니다."
   },
   {
     "type": "mc",
@@ -24,21 +24,21 @@
     ],
     "answer": 4,
     "image": "data/math/img/q02.png",
-    "explanation": "$\\overline{AB}=\\overline{AE}$이므로 $\\angle AEB=\\angle B=80^{\\circ}$입니다. $\\overline{AD}\\parallel\\overline{BC}$이므로 엇각에 의해 $\\angle EAD=\\angle AEB=80^{\\circ}$입니다."
+    "explanation": "$\\overline{AB}=\\overline{AE}$이므로 이등변삼각형 $ABE$에서 $\\angle ABE=\\angle AEB=80^{\\circ}$입니다. $\\overline{AD}\\parallel\\overline{BC}$이므로 엇각에 의해 $\\angle EAD=80^{\\circ}$입니다."
   },
   {
     "type": "mc",
-    "q": "등변사다리꼴 $ABCD$에서 $\\overline{AD}\\parallel\\overline{BC}$, $\\overline{AD}=4$ cm, $\\overline{BC}=10$ cm, $\\overline{AB}=\\overline{CD}=5$ cm일 때, 이 사다리꼴의 넓이는?",
+    "q": "등변사다리꼴 $ABCD$에서 $\\overline{AD}\\parallel\\overline{BC}$, $\\overline{AD}=6$ cm, $\\overline{BC}=12$ cm, $\\overline{AB}=\\overline{CD}=5$ cm일 때, 이 사다리꼴의 넓이는?",
     "options": [
-      "$24$ cm²",
-      "$28$ cm²",
-      "$32$ cm²",
       "$36$ cm²",
-      "$40$ cm²"
+      "$40$ cm²",
+      "$42$ cm²",
+      "$45$ cm²",
+      "$48$ cm²"
     ],
-    "answer": 2,
+    "answer": 3,
     "image": "data/math/img/q03.png",
-    "explanation": "꼭짓점 $A$, $D$에서 $\\overline{BC}$에 수선을 내리면 밑변 쪽 길이는 각각 $\\frac{10-4}{2}=3$ cm이므로 높이는 $\\sqrt{5^{2}-3^{2}}=4$ cm입니다. 넓이는 $\\frac{1}{2}\\times(4+10)\\times 4=28$ cm²입니다."
+    "explanation": "꼭짓점 $A$, $D$에서 $\\overline{BC}$에 수선을 내리면 밑변 쪽 길이는 각각 $\\frac{12-6}{2}=3$ cm입니다. 높이는 피타고라스 정리에 의해 $4$ cm입니다. 따라서 넓이는 $\\frac{1}{2}\\times(6+12)\\times4=36$ cm²입니다."
   },
   {
     "type": "short",
@@ -49,7 +49,7 @@
       "25 cm²"
     ],
     "image": "data/math/img/q04.png",
-    "explanation": "$\\triangle OAD\\sim\\triangle OBC$이고 넓이의 비가 $4:9$이므로 닮음비는 $2:3$입니다. 따라서 $\\overline{AO}:\\overline{OC}=2:3$이고 $\\triangle OAB:\\triangle OBC=2:3$이므로 $\\triangle OAB=6$입니다. $\\triangle OCD=\\triangle OAB=6$이므로 전체 넓이는 $4+9+6+6=25$입니다."
+    "explanation": "$\\triangle OAD\\sim\\triangle OBC$이고 넓이의 비가 $4:9$이므로 닮음비는 $2:3$입니다. 따라서 $\\triangle OAB=6$ cm², $\\triangle OCD=6$ cm²입니다. 전체 넓이는 $4+9+6+6=25$ cm²입니다."
   },
   {
     "type": "mc",
@@ -63,7 +63,7 @@
     ],
     "answer": 2,
     "image": "data/math/img/q05.png",
-    "explanation": "중점연결정리에 의해 $\\overline{EF}=\\overline{HG}=\\frac{1}{2}\\overline{AC}$, $\\overline{FG}=\\overline{EH}=\\frac{1}{2}\\overline{BD}$이므로 $EFGH$는 항상 평행사변형입니다. 마름모가 되려면 이웃한 두 변의 길이가 같아야 하므로 $\\overline{AC}=\\overline{BD}$입니다."
+    "explanation": "중점연결정리에 의해 $EFGH$는 항상 평행사변형입니다. 이웃한 두 변의 길이는 각각 대각선 $AC$, $BD$의 절반이므로 두 대각선의 길이가 같으면 마름모가 됩니다."
   },
   {
     "type": "mc",
@@ -77,7 +77,7 @@
     ],
     "answer": 2,
     "image": "data/math/img/q06.png",
-    "explanation": "$\\overline{AD}\\parallel\\overline{BC}$이므로 $\\angle DAE=\\angle AEB$이고, $\\angle BAE=\\angle DAE$이므로 $\\angle BAE=\\angle AEB$입니다. 따라서 $\\overline{BE}=\\overline{AB}=7$ cm이고 $\\overline{EC}=11-7=4$ cm입니다."
+    "explanation": "$\\overline{AD}\\parallel\\overline{BC}$이므로 엇각에 의해 $\\angle DAE=\\angle AEB$입니다. $AE$가 각의 이등분선이므로 $\\angle BAE=\\angle DAE$입니다. 따라서 $\\overline{BE}=\\overline{AB}=7$ cm이고 $EC=11-7=4$ cm입니다."
   },
   {
     "type": "mc",
@@ -91,7 +91,7 @@
     ],
     "answer": 3,
     "image": "data/math/img/q07.png",
-    "explanation": "평행사변형 내부의 한 점 $P$에 대하여 $\\triangle PAB+\\triangle PCD=\\frac{1}{2}\\times 80=40$ cm²입니다. 따라서 $\\triangle PCD=40-15=25$ cm²입니다."
+    "explanation": "평행사변형 내부의 한 점 $P$에 대하여 $\\triangle PAB+\\triangle PCD=\\frac{1}{2}\\times80=40$ cm²입니다. 따라서 $\\triangle PCD=40-15=25$ cm²입니다."
   },
   {
     "type": "mc",
@@ -104,7 +104,7 @@
       "$64\\pi$ cm³"
     ],
     "answer": 4,
-    "explanation": "닮음비가 $2:3$이면 부피의 비는 $2^{3}:3^{3}=8:27$입니다. $B$의 부피를 $V$라 하면 $16\\pi:V=8:27$이므로 $V=54\\pi$ cm³입니다."
+    "explanation": "닮음비가 $2:3$이면 부피의 비는 $8:27$입니다. 따라서 $16\\pi:V=8:27$이고 $V=54\\pi$ cm³입니다."
   },
   {
     "type": "mc",
@@ -118,7 +118,7 @@
     ],
     "answer": 4,
     "image": "data/math/img/q09.png",
-    "explanation": "$\\triangle ABC$와 $\\triangle ACD$에서 $\\angle A$는 공통이고 $\\angle ABC=\\angle ACD$이므로 $\\triangle ABC\\sim\\triangle ACD$ (AA 닮음)입니다. 따라서 $\\overline{AB}:\\overline{AC}=\\overline{AC}:\\overline{AD}$에서 $\\overline{AB}\\times 4=36$, $\\overline{AB}=9$ cm이므로 $\\overline{DB}=9-4=5$ cm입니다."
+    "explanation": "$\\triangle ABC$와 $\\triangle ACD$는 AA 닮음입니다. 따라서 $AB:AC=AC:AD$이므로 $AB\\times4=36$, $AB=9$ cm입니다. 따라서 $DB=9-4=5$ cm입니다."
   },
   {
     "type": "mc",
@@ -132,7 +132,7 @@
     ],
     "answer": 4,
     "image": "data/math/img/q10.png",
-    "explanation": "$\\triangle ADE\\sim\\triangle ABC$이고 닮음비는 $4:10=2:5$이므로 넓이의 비는 $4:25$입니다. $\\triangle ADE=50\\times\\frac{4}{25}=8$ cm²이므로 사다리꼴 $DBCE$의 넓이는 $50-8=42$ cm²입니다."
+    "explanation": "$\\triangle ADE\\sim\\triangle ABC$이고 닮음비는 $4:10=2:5$입니다. 넓이의 비는 $4:25$이므로 작은 삼각형의 넓이는 $8$ cm²입니다. 따라서 사다리꼴의 넓이는 $50-8=42$ cm²입니다."
   },
   {
     "type": "mc",
@@ -146,7 +146,7 @@
     ],
     "answer": 3,
     "image": "data/math/img/q11.png",
-    "explanation": "$\\triangle ABC$에서 중점연결정리에 의해 $\\overline{MP}=\\frac{1}{2}\\overline{BC}=7$ cm입니다. $\\triangle ACD$에서 $\\overline{PN}=\\frac{1}{2}\\overline{AD}=3$ cm입니다. 따라서 $\\overline{MP}-\\overline{PN}=4$ cm입니다."
+    "explanation": "$\\triangle ABC$에서 중점연결정리에 의해 $MP=7$ cm입니다. $\\triangle ACD$에서 $PN=3$ cm입니다. 따라서 $MP-PN=4$ cm입니다."
   },
   {
     "type": "mc",
@@ -160,7 +160,7 @@
     ],
     "answer": 4,
     "image": "data/math/img/q12.png",
-    "explanation": "각의 이등분선의 성질에 의해 $\\overline{BD}:\\overline{DC}=\\overline{AB}:\\overline{AC}=8:12=2:3$입니다. 높이가 같은 두 삼각형의 넓이의 비는 밑변의 길이의 비와 같으므로 $\\triangle ADC=60\\times\\frac{3}{5}=36$ cm²입니다."
+    "explanation": "각의 이등분선의 성질에 의해 $BD:DC=8:12=2:3$입니다. 두 삼각형의 높이가 같으므로 넓이의 비도 $2:3$입니다. 따라서 $\\triangle ADC=60\\times\\frac{3}{5}=36$ cm²입니다."
   },
   {
     "type": "mc",
@@ -174,11 +174,11 @@
     ],
     "answer": 4,
     "image": "data/math/img/q13.png",
-    "explanation": "$P$는 $\\triangle ABC$의 두 중선 $AM$, $BO$의 교점이므로 무게중심이고, $\\overline{PO}=\\frac{1}{3}\\overline{BO}=3$ cm입니다. 같은 방법으로 $Q$는 $\\triangle ACD$의 무게중심이므로 $\\overline{OQ}=\\frac{1}{3}\\overline{DO}=3$ cm입니다. 따라서 $\\overline{PQ}=3+3=6$ cm입니다."
+    "explanation": "$P$와 $Q$는 각각 삼각형의 무게중심입니다. 따라서 $PO=3$ cm, $OQ=3$ cm이고 $PQ=3+3=6$ cm입니다."
   },
   {
     "type": "short",
-    "q": "$\\angle A=90^{\\circ}$인 직각삼각형 $ABC$에서 $\\overline{AB}=6$ cm, $\\overline{AC}=8$ cm이고, 꼭짓점 $A$에서 빗변 $BC$에 내린 수선의 발을 $D$라 할 때, $\\overline{AD}$의 길이는 몇 cm인지 구하시오. (소수로 답하시오.)",
+    "q": "$\\angle A=90^{\\circ}$인 직각삼각형 $ABC$에서 $\\overline{AB}=6$ cm, $\\overline{AC}=8$ cm이고, 꼭짓점 $A$에서 빗변 $BC$에 내린 수선의 발을 $D$라 할 때, $\\overline{AD}$의 길이는 몇 cm인지 구하시오.",
     "answers": [
       "4.8",
       "$4.8$",
@@ -186,7 +186,7 @@
       "24/5"
     ],
     "image": "data/math/img/q14.png",
-    "explanation": "피타고라스 정리에서 $\\overline{BC}=10$ cm입니다. 삼각형의 넓이를 두 가지로 나타내면 $\\frac{1}{2}\\times 6\\times 8=\\frac{1}{2}\\times 10\\times\\overline{AD}$이므로 $\\overline{AD}=4.8$ cm입니다."
+    "explanation": "피타고라스 정리에 의해 $BC=10$ cm입니다. 삼각형의 넓이를 두 가지로 나타내면 $\\frac{1}{2}\\times6\\times8=\\frac{1}{2}\\times10\\times AD$이므로 $AD=4.8$ cm입니다."
   },
   {
     "type": "mc",
@@ -214,7 +214,7 @@
     ],
     "answer": 2,
     "image": "data/math/img/q16.png",
-    "explanation": "$\\overline{AO}:\\overline{OC}=\\overline{AD}:\\overline{BC}=1:2$이므로 $\\overline{AO}:\\overline{AC}=1:3$입니다. $\\triangle ABC$에서 $\\overline{EO}\\parallel\\overline{BC}$이므로 $\\overline{EO}=\\frac{1}{3}\\times 12=4$ cm이고, 같은 방법으로 $\\overline{OF}=4$ cm입니다. 따라서 $\\overline{EF}=8$ cm입니다."
+    "explanation": "$AO:OC=1:2$이므로 $AO:AC=1:3$입니다. 평행선의 성질에 의해 $EO=4$ cm, $OF=4$ cm입니다. 따라서 $EF=8$ cm입니다."
   },
   {
     "type": "mc",
@@ -227,7 +227,7 @@
       "$168$ cm²"
     ],
     "answer": 4,
-    "explanation": "가로, 세로, 높이를 $k$, $2k$, $2k$라 하면 대각선의 길이는 $\\sqrt{k^{2}+4k^{2}+4k^{2}}=3k=9$이므로 $k=3$입니다. 세 모서리의 길이는 $3$, $6$, $6$ cm이므로 겉넓이는 $2\\times(3\\times 6+6\\times 6+3\\times 6)=144$ cm²입니다."
+    "explanation": "가로, 세로, 높이를 $3$, $6$, $6$ cm라 하면 대각선의 길이는 $\\sqrt{3^2+6^2+6^2}=9$ cm입니다. 겉넓이는 $2\\times(3\\times6+6\\times6+3\\times6)=144$ cm²입니다."
   },
   {
     "type": "mc",
@@ -241,7 +241,7 @@
     ],
     "answer": 4,
     "image": "data/math/img/q19.png",
-    "explanation": "직사각형의 각 변의 중점을 이어 만든 사각형은 마름모입니다. 한 변의 길이는 가로의 절반 $8$ cm와 세로의 절반 $6$ cm를 두 변으로 하는 직각삼각형의 빗변이므로 $\\sqrt{8^{2}+6^{2}}=10$ cm입니다. 따라서 둘레는 $4\\times 10=40$ cm입니다."
+    "explanation": "한 변의 길이는 가로의 절반인 $8$ cm와 세로의 절반인 $6$ cm를 두 변으로 하는 직각삼각형의 빗변입니다. 피타고라스 정리에 의해 한 변의 길이는 $10$ cm이고 둘레는 $40$ cm입니다."
   },
   {
     "type": "short",
@@ -251,7 +251,7 @@
       "$26$"
     ],
     "image": "data/math/img/q20.png",
-    "explanation": "지름이 $d$인 반원의 넓이는 $\\frac{\\pi d^{2}}{8}$입니다. $\\overline{AB}^{2}=64$, $\\overline{AC}^{2}=144$이므로 피타고라스 정리에 의해 $\\overline{BC}^{2}=208$입니다. 따라서 $\\overline{BC}$를 지름으로 하는 반원의 넓이는 $\\frac{208\\pi}{8}=26\\pi$이므로 $k=26$입니다."
+    "explanation": "지름이 $d$인 반원의 넓이는 $\\frac{\\pi d^2}{8}$입니다. 피타고라스 정리에 의해 빗변을 지름으로 하는 반원의 넓이는 두 직각변을 지름으로 하는 반원의 넓이의 합과 같습니다. 따라서 $k=8+18=26$입니다."
   },
   {
     "type": "mc",
@@ -265,7 +265,7 @@
     ],
     "answer": 2,
     "image": "data/math/img/q21.png",
-    "explanation": "직사각형 내부의 한 점 $P$에 대하여 $\\overline{PA}^{2}+\\overline{PC}^{2}=\\overline{PB}^{2}+\\overline{PD}^{2}$가 성립합니다. $1+64=16+\\overline{PD}^{2}$이므로 $\\overline{PD}^{2}=49$이고 $\\overline{PD}=7$입니다."
+    "explanation": "직사각형 내부의 한 점 $P$에 대하여 $PA^2+PC^2=PB^2+PD^2$가 성립합니다. $1+64=16+PD^2$이므로 $PD^2=49$이고 $PD=7$입니다."
   },
   {
     "type": "mc",
@@ -279,7 +279,7 @@
     ],
     "answer": 2,
     "image": "data/math/img/q22.png",
-    "explanation": "접었으므로 $\\overline{AF}=\\overline{AD}=10$ cm이고, $\\triangle ABF$에서 $\\overline{BF}=\\sqrt{10^{2}-8^{2}}=6$ cm이므로 $\\overline{FC}=4$ cm입니다. $\\overline{DE}=\\overline{EF}=x$ cm라 하면 $\\overline{CE}=8-x$이고, $\\triangle ECF$에서 $x^{2}=(8-x)^{2}+4^{2}$이므로 $16x=80$, $x=5$ cm입니다."
+    "explanation": "접었으므로 $AF=AD=10$ cm입니다. 삼각형 $ABF$에서 피타고라스 정리에 의해 $BF=6$ cm이므로 $FC=4$ cm입니다. $DE=EF=x$ cm라 하면 $CE=8-x$입니다. 삼각형 $ECF$에서 $x^2=(8-x)^2+4^2$이므로 $x=5$ cm입니다."
   },
   {
     "type": "mc",
@@ -293,7 +293,7 @@
     ],
     "answer": 3,
     "image": "data/math/img/q23.png",
-    "explanation": "마름모의 두 대각선은 서로를 수직이등분하므로 한 변의 길이는 $\\sqrt{6^{2}+8^{2}}=10$ cm입니다. 마름모의 넓이는 $\\frac{1}{2}\\times 12\\times 16=96$ cm²이고, 이는 (밑변)$\\times$(높이)와 같으므로 $10\\times\\overline{AH}=96$, $\\overline{AH}=9.6$ cm입니다."
+    "explanation": "마름모의 두 대각선은 서로 수직이등분하므로 한 변의 길이는 $\\sqrt{6^2+8^2}=10$ cm입니다. 마름모의 넓이는 $\\frac{1}{2}\\times12\\times16=96$ cm²입니다. 따라서 $10\\times AH=96$이고 $AH=9.6$ cm입니다."
   },
   {
     "type": "short",
@@ -303,7 +303,7 @@
       "$30$",
       "30개"
     ],
-    "explanation": "일의 자리가 $0$인 경우는 $4\\times 3=12$(개)입니다. 일의 자리가 $2$인 경우 백의 자리에는 $0$과 $2$를 제외한 $3$가지, 십의 자리에는 남은 $3$가지가 올 수 있어 $3\\times 3=9$(개)입니다. 일의 자리가 $4$인 경우도 같은 방법으로 $9$개이므로 모두 $12+9+9=30$(개)입니다."
+    "explanation": "일의 자리가 $0$인 경우는 $4\\times3=12$개입니다. 일의 자리가 $2$인 경우는 $3\\times3=9$개이고, $4$인 경우도 $9$개입니다. 따라서 모두 $12+9+9=30$개입니다."
   },
   {
     "type": "mc",
@@ -316,7 +316,7 @@
       "$216$"
     ],
     "answer": 3,
-    "explanation": "남학생 $3$명을 먼저 한 줄로 세우는 경우의 수는 $3\\times 2\\times 1=6$입니다. 남학생 사이사이와 양 끝의 $4$개 자리 중 $3$곳에 여학생 $3$명을 세우는 경우의 수는 $4\\times 3\\times 2=24$입니다. 따라서 $6\\times 24=144$입니다."
+    "explanation": "남학생 3명을 세우는 경우는 $3!=6$가지입니다. 남학생 사이와 양 끝의 4개 자리 중 3곳에 여학생을 세우는 경우는 $4\\times3\\times2=24$가지입니다. 따라서 $6\\times24=144$가지입니다."
   },
   {
     "type": "mc",
@@ -329,7 +329,7 @@
       "$38$"
     ],
     "answer": 2,
-    "explanation": "전체 $7$명 중 대표 $3$명을 뽑는 경우의 수는 $\\frac{7\\times 6\\times 5}{3\\times 2\\times 1}=35$입니다. 여학생이 한 명도 없는, 즉 남학생 $4$명 중 $3$명을 뽑는 경우의 수는 $4$입니다. 따라서 $35-4=31$입니다."
+    "explanation": "전체 7명 중 3명을 뽑는 경우는 35가지입니다. 남학생만 3명을 뽑는 경우는 4가지입니다. 따라서 $35-4=31$가지입니다."
   },
   {
     "type": "mc",
@@ -342,7 +342,7 @@
       "$\\frac{1}{2}$"
     ],
     "answer": 4,
-    "explanation": "해 $x=\\frac{b}{a}$가 자연수이려면 $b$가 $a$의 배수여야 합니다. $a=1$이면 $6$가지, $a=2$이면 $b=2,4,6$의 $3$가지, $a=3$이면 $b=3,6$의 $2$가지, $a=4,5,6$이면 각각 $1$가지이므로 모두 $6+3+2+1+1+1=14$(가지)입니다. 전체 경우의 수는 $36$이므로 확률은 $\\frac{14}{36}=\\frac{7}{18}$입니다."
+    "explanation": "$x=\\frac{b}{a}$가 자연수가 되려면 $b$가 $a$의 배수여야 합니다. 가능한 경우는 $6+3+2+1+1+1=14$가지입니다. 전체 경우의 수는 36가지이므로 확률은 $\\frac{14}{36}=\\frac{7}{18}$입니다."
   },
   {
     "type": "mc",
@@ -355,7 +355,7 @@
       "$\\frac{4}{5}$"
     ],
     "answer": 2,
-    "explanation": "흰 공이 먼저, 빨간 공이 나중에 나올 확률은 $\\frac{4}{10}\\times\\frac{6}{9}=\\frac{4}{15}$입니다. 빨간 공이 먼저, 흰 공이 나중에 나올 확률은 $\\frac{6}{10}\\times\\frac{4}{9}=\\frac{4}{15}$입니다. 따라서 구하는 확률은 $\\frac{4}{15}+\\frac{4}{15}=\\frac{8}{15}$입니다."
+    "explanation": "흰 공 다음 빨간 공이 나올 확률은 $\\frac{4}{10}\\times\\frac{6}{9}=\\frac{4}{15}$입니다. 빨간 공 다음 흰 공이 나올 확률도 $\\frac{4}{15}$입니다. 따라서 구하는 확률은 $\\frac{8}{15}$입니다."
   },
   {
     "type": "short",
@@ -364,7 +364,7 @@
       "$\\frac{11}{12}$",
       "11/12"
     ],
-    "explanation": "(적어도 한 사람이 맞힐 확률) $=1-$(두 사람 모두 못 맞힐 확률)입니다. 두 사람 모두 못 맞힐 확률은 $\\frac{1}{4}\\times\\frac{1}{3}=\\frac{1}{12}$이므로 구하는 확률은 $1-\\frac{1}{12}=\\frac{11}{12}$입니다."
+    "explanation": "적어도 한 사람이 맞힐 확률은 두 사람 모두 못 맞힐 확률을 전체 확률에서 빼면 됩니다. 두 사람 모두 못 맞힐 확률은 $\\frac{1}{4}\\times\\frac{1}{3}=\\frac{1}{12}$이므로 구하는 확률은 $1-\\frac{1}{12}=\\frac{11}{12}$입니다."
   },
   {
     "type": "mc",
@@ -378,7 +378,7 @@
     ],
     "answer": 3,
     "image": "data/math/img/q29.png",
-    "explanation": "$\\overline{AD}\\parallel\\overline{BC}$이므로 엇각에 의해 $\\overline{BF}=\\overline{AB}=6$ cm, $\\overline{AE}=\\overline{AB}=6$ cm입니다. 따라서 $\\overline{AE}\\parallel\\overline{BF}$이고 $\\overline{AE}=\\overline{BF}$이므로 사각형 $ABFE$는 평행사변형이며, 이웃한 두 변 $\\overline{AB}=\\overline{BF}=6$ cm이므로 마름모입니다. 평행사변형 $ABCD$의 높이는 $40\\div 10=4$ cm이므로 사각형 $ABFE$의 넓이는 $6\\times 4=24$ cm²입니다."
+    "explanation": "$AD\\parallel BC$이므로 $BF=AB=6$ cm이고 $AE=AB=6$ cm입니다. 따라서 사각형 $ABFE$는 마름모입니다. 평행사변형의 높이는 $40\\div10=4$ cm이므로 사각형 $ABFE$의 넓이는 $6\\times4=24$ cm²입니다."
   },
   {
     "type": "mc",
@@ -391,6 +391,6 @@
       "$\\frac{2}{3}$"
     ],
     "answer": 2,
-    "explanation": "전체 경우의 수는 $3^{3}=27$입니다. 세 사람이 모두 같은 것을 내는 경우는 $3$가지, 세 사람이 모두 다른 것을 내는 경우는 $3\\times 2\\times 1=6$가지로 승부가 결정되지 않는 경우는 $9$가지입니다. 따라서 확률은 $\\frac{9}{27}=\\frac{1}{3}$입니다."
+    "explanation": "전체 경우의 수는 $3^3=27$입니다. 세 사람이 모두 같은 것을 내는 경우는 3가지, 모두 다른 것을 내는 경우는 6가지입니다. 따라서 승부가 결정되지 않는 경우는 9가지이고 확률은 $\\frac{9}{27}=\\frac{1}{3}$입니다."
   }
 ]
