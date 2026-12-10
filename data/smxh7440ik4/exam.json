@@ -1,1 +1,326 @@
-[]
+[
+  {
+    "type": "mc",
+    "q": "사각형 ABCD의 네 변 AB, BC, CD, DA의 중점을 각각 E, F, G, H라 하자. □EFGH가 마름모가 되기 위한 □ABCD의 조건은?",
+    "options": [
+      "두 대각선의 길이가 같다",
+      "두 대각선이 서로 수직이다",
+      "한 쌍의 대변이 평행하다",
+      "두 대각선이 서로 다른 것을 이등분한다",
+      "이웃하는 두 변의 길이가 같다"
+    ],
+    "answer": 1,
+    "explanation": "삼각형의 두 변의 중점을 연결한 선분의 성질로 $\\overline{EF}=\\overline{HG}=\\frac{1}{2}\\overline{AC}$, $\\overline{FG}=\\overline{EH}=\\frac{1}{2}\\overline{BD}$ 이므로 □EFGH는 항상 평행사변형입니다. 이웃하는 두 변의 길이가 같으려면 $\\overline{AC}=\\overline{BD}$, 즉 두 대각선의 길이가 같아야 합니다."
+  },
+  {
+    "type": "short",
+    "q": "마름모 ABCD의 두 대각선의 길이의 합이 28 cm이고 넓이가 96 cm²일 때, 마름모의 한 변의 길이는 몇 cm인가? (숫자만 입력)",
+    "answers": [
+      "10"
+    ],
+    "explanation": "두 대각선의 길이를 $a$, $b$라 하면 $a+b=28$, $\\frac{1}{2}ab=96$에서 $ab=192$이므로 두 대각선의 길이는 12 cm, 16 cm입니다. 마름모의 두 대각선은 서로 수직이등분하므로 한 변은 반대각선의 절반인 6 cm, 8 cm를 두 변으로 하는 직각삼각형의 빗변이고, 피타고라스 정리에 의해 $6^2+8^2=10^2$ 이므로 10 cm입니다."
+  },
+  {
+    "type": "short",
+    "q": "직사각형 ABCD의 내부의 한 점 P에 대하여 $\\overline{PA}=2$ cm, $\\overline{PB}=7$ cm, $\\overline{PC}=9$ cm일 때, $\\overline{PD}$의 길이는 몇 cm인가? (숫자만 입력)",
+    "answers": [
+      "6"
+    ],
+    "explanation": "P에서 네 변에 내린 수선의 길이를 이용해 피타고라스 정리를 적용하면 직사각형 내부의 점 P에서 $\\overline{PA}^2+\\overline{PC}^2=\\overline{PB}^2+\\overline{PD}^2$ 가 성립합니다. $4+81=49+\\overline{PD}^2$ 이므로 $\\overline{PD}^2=36$, $\\overline{PD}=6$ cm입니다."
+  },
+  {
+    "type": "short",
+    "q": "$\\overline{AD}/\\!/\\overline{BC}$인 등변사다리꼴 ABCD에서 $\\overline{AD}=4$ cm, $\\overline{BC}=10$ cm이고 두 대각선이 서로 수직이다. 이 사다리꼴의 넓이는 몇 cm²인가? (숫자만 입력)",
+    "answers": [
+      "49"
+    ],
+    "explanation": "대각선의 교점을 O라 하면 등변사다리꼴이므로 $\\triangle OAD$, $\\triangle OBC$는 모두 직각이등변삼각형입니다. 따라서 O에서 $\\overline{AD}$, $\\overline{BC}$까지의 거리는 각각 2 cm, 5 cm이고 높이는 7 cm입니다. 넓이는 $\\frac{1}{2}\\times(4+10)\\times7=49$ cm²입니다."
+  },
+  {
+    "type": "short",
+    "q": "평행사변형 ABCD에서 $\\overline{AB}=9$ cm, $\\overline{AD}=14$ cm이다. ∠A의 이등분선이 변 BC와 만나는 점을 E, ∠D의 이등분선이 변 BC와 만나는 점을 F라 할 때, $\\overline{EF}$의 길이는 몇 cm인가? (숫자만 입력)",
+    "answers": [
+      "4"
+    ],
+    "explanation": "$\\overline{AD}/\\!/\\overline{BC}$이므로 ∠DAE=∠AEB(엇각)이고 ∠BAE=∠DAE이므로 $\\overline{BE}=\\overline{AB}=9$ cm입니다. 같은 방법으로 $\\overline{CF}=\\overline{CD}=9$ cm입니다. $\\overline{BC}=14$ cm이므로 $\\overline{EF}=\\overline{BE}+\\overline{CF}-\\overline{BC}=9+9-14=4$ cm입니다."
+  },
+  {
+    "type": "short",
+    "q": "서로 닮은 두 원뿔 A, B의 겉넓이의 비가 4 : 9이다. 원뿔 A의 부피가 $24\\pi$ cm³일 때, 원뿔 B의 부피는 몇 cm³인가? ($\\pi$ 포함해서 입력, 예: 10π)",
+    "answers": [
+      "81π",
+      "81pi",
+      "81\\pi"
+    ],
+    "explanation": "겉넓이의 비가 $2^2:3^2$이므로 닮음비는 2 : 3이고, 부피의 비는 $2^3:3^3=8:27$입니다. 따라서 $24\\pi : (\\text{B의 부피}) = 8:27$ 에서 B의 부피는 $81\\pi$ cm³입니다."
+  },
+  {
+    "type": "mc",
+    "q": "높이가 24 cm인 원뿔 모양의 그릇을 꼭짓점이 아래로 향하게 세워 놓고 물을 부었더니 물의 부피가 그릇을 가득 채웠을 때 부피의 $\\frac{8}{27}$이 되었다. 이때 물의 높이는?",
+    "options": [
+      "12 cm",
+      "14 cm",
+      "16 cm",
+      "18 cm",
+      "20 cm"
+    ],
+    "answer": 3,
+    "explanation": "물이 담긴 부분과 그릇 전체는 서로 닮은 원뿔이고, 부피의 비가 $8:27=2^3:3^3$이므로 닮음비는 2 : 3입니다. 따라서 물의 높이는 $24\\times\\frac{2}{3}=16$ cm입니다."
+  },
+  {
+    "type": "mc",
+    "q": "$\\overline{AD}/\\!/\\overline{BC}$인 사다리꼴 ABCD에서 $\\overline{AD}=6$ cm, $\\overline{BC}=10$ cm이고 두 대각선의 교점을 O라 하자. $\\triangle AOD$의 넓이가 18 cm²일 때, 사다리꼴 ABCD의 넓이는?",
+    "options": [
+      "100 cm²",
+      "112 cm²",
+      "120 cm²",
+      "128 cm²",
+      "144 cm²"
+    ],
+    "answer": 4,
+    "explanation": "$\\triangle AOD \\backsim \\triangle COB$이고 닮음비가 6 : 10 = 3 : 5이므로 넓이의 비는 9 : 25이고 $\\triangle BOC=50$ cm²입니다. 또 $\\overline{AO}:\\overline{OC}=3:5$이므로 높이가 같은 $\\triangle AOB:\\triangle BOC=3:5$에서 $\\triangle AOB=30$ cm²이고, $\\triangle DOC=\\triangle AOB=30$ cm²입니다. 따라서 넓이는 $18+50+30+30=128$ cm²입니다."
+  },
+  {
+    "type": "short",
+    "q": "삼각형 ABC에서 $\\overline{AB}=16$ cm, $\\overline{AC}=12$ cm이다. 변 AB 위의 점 D에 대하여 ∠ACD=∠ABC일 때, $\\overline{BD}$의 길이는 몇 cm인가? (숫자만 입력)",
+    "answers": [
+      "7"
+    ],
+    "explanation": "$\\triangle ABC$와 $\\triangle ACD$에서 ∠A는 공통, ∠ABC=∠ACD이므로 AA 닮음입니다. 따라서 $\\overline{AB}:\\overline{AC}=\\overline{AC}:\\overline{AD}$, 즉 $16:12=12:\\overline{AD}$에서 $\\overline{AD}=9$ cm입니다. $\\overline{BD}=16-9=7$ cm입니다."
+  },
+  {
+    "type": "mc",
+    "q": "∠A=90°인 직각삼각형 ABC의 꼭짓점 A에서 변 BC에 내린 수선의 발을 H라 하자. $\\overline{BH}=4$ cm, $\\overline{CH}=9$ cm일 때, $\\triangle ABC$의 넓이는?",
+    "options": [
+      "36 cm²",
+      "39 cm²",
+      "42 cm²",
+      "45 cm²",
+      "52 cm²"
+    ],
+    "answer": 2,
+    "explanation": "$\\triangle HBA \\backsim \\triangle HAC$ (AA 닮음)이므로 $\\overline{BH}:\\overline{AH}=\\overline{AH}:\\overline{CH}$, 즉 $4:\\overline{AH}=\\overline{AH}:9$에서 $\\overline{AH}^2=36$, $\\overline{AH}=6$ cm입니다. $\\overline{BC}=4+9=13$ cm이므로 넓이는 $\\frac{1}{2}\\times13\\times6=39$ cm²입니다."
+  },
+  {
+    "type": "short",
+    "q": "삼각형 ABC의 변 AB, AC 위에 각각 점 D, E를 잡아 $\\overline{DE}/\\!/\\overline{BC}$가 되게 하였더니 $\\triangle ADE$의 넓이와 사각형 DBCE의 넓이의 비가 4 : 5가 되었다. $\\overline{AB}=18$ cm일 때, $\\overline{AD}$의 길이는 몇 cm인가? (숫자만 입력)",
+    "answers": [
+      "12"
+    ],
+    "explanation": "$\\triangle ADE:\\triangle ABC=4:(4+5)=4:9=2^2:3^2$ 이므로 $\\triangle ADE \\backsim \\triangle ABC$의 닮음비는 2 : 3입니다. 따라서 $\\overline{AD}=18\\times\\frac{2}{3}=12$ cm입니다."
+  },
+  {
+    "type": "mc",
+    "q": "$\\overline{AD}/\\!/\\overline{BC}$인 사다리꼴 ABCD에서 $\\overline{AD}=12$ cm, $\\overline{BC}=20$ cm이고 두 대각선의 교점을 O라 하자. 점 O를 지나 $\\overline{BC}$에 평행한 직선이 $\\overline{AB}$, $\\overline{DC}$와 만나는 점을 각각 E, F라 할 때, $\\overline{EF}$의 길이는?",
+    "options": [
+      "14 cm",
+      "15 cm",
+      "16 cm",
+      "17 cm",
+      "18 cm"
+    ],
+    "answer": 2,
+    "explanation": "$\\triangle AOD \\backsim \\triangle COB$이므로 $\\overline{AO}:\\overline{OC}=12:20=3:5$이고 $\\overline{AO}:\\overline{AC}=3:8$입니다. $\\triangle ABC$에서 $\\overline{EO}/\\!/\\overline{BC}$이므로 $\\overline{EO}=20\\times\\frac{3}{8}=7.5$ cm입니다. 같은 방법으로 $\\overline{OF}=7.5$ cm이므로 $\\overline{EF}=15$ cm입니다."
+  },
+  {
+    "type": "short",
+    "q": "넓이가 72 cm²인 삼각형 ABC의 무게중심을 G라 하자. 점 G를 지나 $\\overline{BC}$에 평행한 직선이 $\\overline{AB}$, $\\overline{AC}$와 만나는 점을 각각 P, Q라 할 때, 사각형 PBCQ의 넓이는 몇 cm²인가? (숫자만 입력)",
+    "answers": [
+      "40"
+    ],
+    "explanation": "$\\overline{AD}$를 중선이라 하면 $\\overline{AG}:\\overline{AD}=2:3$이므로 $\\triangle APQ \\backsim \\triangle ABC$의 닮음비는 2 : 3, 넓이의 비는 4 : 9입니다. $\\triangle APQ=72\\times\\frac{4}{9}=32$ cm²이므로 사각형 PBCQ의 넓이는 $72-32=40$ cm²입니다."
+  },
+  {
+    "type": "mc",
+    "q": "넓이가 72 cm²인 평행사변형 ABCD에서 변 BC, CD의 중점을 각각 M, N이라 하고, 대각선 BD가 $\\overline{AM}$, $\\overline{AN}$과 만나는 점을 각각 P, Q라 하자. $\\triangle APQ$의 넓이는?",
+    "options": [
+      "9 cm²",
+      "10 cm²",
+      "12 cm²",
+      "14 cm²",
+      "18 cm²"
+    ],
+    "answer": 3,
+    "explanation": "두 대각선의 교점을 O라 하면 P는 $\\triangle ABC$의 두 중선 $\\overline{AM}$, $\\overline{BO}$의 교점이므로 무게중심이고 $\\overline{BP}=\\frac{2}{3}\\overline{BO}=\\frac{1}{3}\\overline{BD}$입니다. 같은 방법으로 $\\overline{DQ}=\\frac{1}{3}\\overline{BD}$이므로 $\\overline{PQ}=\\frac{1}{3}\\overline{BD}$입니다. $\\triangle ABD=36$ cm²이고 높이가 같으므로 $\\triangle APQ=\\frac{1}{3}\\times36=12$ cm²입니다."
+  },
+  {
+    "type": "short",
+    "q": "∠B=90°인 직각삼각형 ABC에서 $\\overline{AB}=9$ cm, $\\overline{BC}=12$ cm이다. 삼각형 ABC의 무게중심을 G라 할 때, $\\overline{AG}^2+\\overline{BG}^2+\\overline{CG}^2$의 값은? (숫자만 입력)",
+    "answers": [
+      "150"
+    ],
+    "explanation": "$\\overline{AC}=15$ cm입니다. B를 원점, A(0, 9), C(12, 0)으로 놓으면 무게중심은 G(4, 3)입니다. 피타고라스 정리에 의해 $\\overline{AG}^2=4^2+6^2=52$, $\\overline{BG}^2=4^2+3^2=25$, $\\overline{CG}^2=8^2+3^2=73$이므로 합은 150입니다."
+  },
+  {
+    "type": "mc",
+    "q": "∠A=∠B=90°이고 $\\overline{AD}/\\!/\\overline{BC}$인 사다리꼴 ABCD에서 $\\overline{AB}=12$ cm, $\\overline{AD}=4$ cm, $\\overline{CD}=13$ cm일 때, 이 사다리꼴의 넓이는?",
+    "options": [
+      "72 cm²",
+      "75 cm²",
+      "78 cm²",
+      "81 cm²",
+      "84 cm²"
+    ],
+    "answer": 3,
+    "explanation": "점 D에서 $\\overline{BC}$에 내린 수선의 발을 H라 하면 $\\overline{DH}=12$ cm이고 $\\triangle DHC$에서 $\\overline{HC}^2=13^2-12^2=25$이므로 $\\overline{HC}=5$ cm입니다. $\\overline{BC}=4+5=9$ cm이므로 넓이는 $\\frac{1}{2}\\times(4+9)\\times12=78$ cm²입니다."
+  },
+  {
+    "type": "short",
+    "q": "빗변의 길이가 13 cm이고 둘레의 길이가 30 cm인 직각삼각형의 넓이는 몇 cm²인가? (숫자만 입력)",
+    "answers": [
+      "30"
+    ],
+    "explanation": "직각을 낀 두 변의 길이를 $a$, $b$라 하면 $a+b=30-13=17$, $a^2+b^2=13^2=169$입니다. $(a+b)^2=a^2+b^2+2ab$에서 $289=169+2ab$이므로 $ab=60$이고 넓이는 $\\frac{1}{2}ab=30$ cm²입니다."
+  },
+  {
+    "type": "short",
+    "q": "가로가 10 cm, 세로가 8 cm인 직사각형 모양의 종이 ABCD (AB=8 cm, AD=10 cm)가 있다. 꼭짓점 D가 변 BC 위의 점 F에 오도록 접었을 때, 접는 선이 변 CD와 만나는 점을 E라 한다. 이때 $\\triangle AFE$의 넓이는 몇 cm²인가? (숫자만 입력)",
+    "answers": [
+      "25"
+    ],
+    "explanation": "접었으므로 $\\overline{AF}=\\overline{AD}=10$ cm이고 $\\triangle ABF$에서 $\\overline{BF}^2=10^2-8^2=36$이므로 $\\overline{BF}=6$ cm, $\\overline{FC}=4$ cm입니다. $\\overline{CE}=x$라 하면 $\\overline{EF}=\\overline{ED}=8-x$이고 $\\triangle EFC$에서 $x^2+4^2=(8-x)^2$이므로 $x=3$, $\\overline{EF}=5$ cm입니다. ∠AFE=∠ADE=90°이므로 $\\triangle AFE=\\frac{1}{2}\\times10\\times5=25$ cm²입니다."
+  },
+  {
+    "type": "mc",
+    "q": "0, 1, 2, 3, 4가 각각 적힌 5장의 카드 중에서 3장을 뽑아 한 줄로 세워 만들 수 있는 세 자리 짝수는 모두 몇 개인가?",
+    "options": [
+      "24개",
+      "28개",
+      "30개",
+      "32개",
+      "36개"
+    ],
+    "answer": 3,
+    "explanation": "일의 자리가 0이면 백의 자리 4가지, 십의 자리 3가지로 $4\\times3=12$개입니다. 일의 자리가 2이면 백의 자리는 0과 2를 제외한 3가지, 십의 자리는 남은 3가지이므로 $3\\times3=9$개이고, 일의 자리가 4일 때도 9개입니다. 따라서 $12+9+9=30$개입니다."
+  },
+  {
+    "type": "short",
+    "q": "한 번에 1계단 또는 2계단씩 오를 수 있다. 6계단을 오르는 방법은 모두 몇 가지인가? (단, 마지막에 정확히 6계단째에 도착해야 한다. 숫자만 입력)",
+    "answers": [
+      "13"
+    ],
+    "explanation": "$n$계단을 오르는 방법의 수는 마지막 걸음이 1계단이면 $n-1$계단까지, 2계단이면 $n-2$계단까지의 방법의 수를 더한 것입니다. 1계단 1가지, 2계단 2가지이므로 3계단 3가지, 4계단 5가지, 5계단 8가지, 6계단 $8+5=13$가지입니다."
+  },
+  {
+    "type": "short",
+    "q": "동전 3개와 주사위 1개를 동시에 던질 때, 동전의 앞면이 2개 이하로 나오고 주사위의 눈이 짝수일 확률을 기약분수로 구하시오. (예: 3/8)",
+    "answers": [
+      "7/16"
+    ],
+    "explanation": "동전 3개가 모두 앞면일 확률이 $\\frac{1}{8}$이므로 앞면이 2개 이하일 확률은 $1-\\frac{1}{8}=\\frac{7}{8}$입니다. 주사위의 눈이 짝수일 확률은 $\\frac{1}{2}$이고 두 사건은 서로 영향을 주지 않으므로 $\\frac{7}{8}\\times\\frac{1}{2}=\\frac{7}{16}$입니다."
+  },
+  {
+    "type": "short",
+    "q": "서로 다른 두 개의 주사위를 동시에 던질 때, 나온 두 눈의 수의 합이 8 이상이고 두 눈의 수의 곱이 짝수일 확률을 기약분수로 구하시오. (예: 3/8)",
+    "answers": [
+      "1/3",
+      "12/36"
+    ],
+    "explanation": "합이 8 이상인 경우는 합이 8, 9, 10, 11, 12인 경우로 $5+4+3+2+1=15$가지입니다. 이 중 곱이 홀수인 경우는 두 눈이 모두 홀수인 (3, 5), (5, 3), (5, 5)의 3가지이므로 곱이 짝수인 경우는 12가지입니다. 확률은 $\\frac{12}{36}=\\frac{1}{3}$입니다."
+  },
+  {
+    "type": "mc",
+    "q": "주머니 A에는 흰 공 3개와 검은 공 2개가, 주머니 B에는 흰 공 2개와 검은 공 4개가 들어 있다. 두 주머니에서 공을 각각 한 개씩 임의로 꺼낼 때, 꺼낸 두 공의 색이 서로 다를 확률은?",
+    "options": [
+      "7/15",
+      "8/15",
+      "3/5",
+      "11/15",
+      "2/5"
+    ],
+    "answer": 2,
+    "explanation": "A에서 흰 공, B에서 검은 공을 꺼낼 확률은 $\\frac{3}{5}\\times\\frac{4}{6}=\\frac{12}{30}$이고, A에서 검은 공, B에서 흰 공을 꺼낼 확률은 $\\frac{2}{5}\\times\\frac{2}{6}=\\frac{4}{30}$입니다. 두 사건은 동시에 일어나지 않으므로 합은 $\\frac{16}{30}=\\frac{8}{15}$입니다."
+  },
+  {
+    "type": "short",
+    "q": "세 사람 A, B, C가 각각 한 번씩 슛을 쏠 때 성공할 확률이 각각 $\\frac{1}{2}$, $\\frac{2}{3}$, $\\frac{3}{4}$이다. 세 사람 중 정확히 한 사람만 성공할 확률을 기약분수로 구하시오. (예: 3/8)",
+    "answers": [
+      "1/4",
+      "6/24"
+    ],
+    "explanation": "A만 성공할 확률은 $\\frac{1}{2}\\times\\frac{1}{3}\\times\\frac{1}{4}=\\frac{1}{24}$, B만 성공할 확률은 $\\frac{1}{2}\\times\\frac{2}{3}\\times\\frac{1}{4}=\\frac{2}{24}$, C만 성공할 확률은 $\\frac{1}{2}\\times\\frac{1}{3}\\times\\frac{3}{4}=\\frac{3}{24}$입니다. 세 경우는 동시에 일어나지 않으므로 합은 $\\frac{6}{24}=\\frac{1}{4}$입니다."
+  },
+  {
+    "type": "short",
+    "q": "수직선 위의 원점에 점 P가 있다. 동전 한 개를 던져 앞면이 나오면 P를 오른쪽으로 1칸, 뒷면이 나오면 왼쪽으로 1칸 이동한다. 동전을 4번 던진 후 P가 원점에 있을 확률을 기약분수로 구하시오. (예: 3/8)",
+    "answers": [
+      "3/8",
+      "6/16"
+    ],
+    "explanation": "모든 경우의 수는 $2^4=16$입니다. 원점으로 돌아오려면 앞면이 정확히 2번, 뒷면이 정확히 2번 나와야 하고, 4번 중 앞면이 나오는 2번의 위치를 고르는 경우는 6가지입니다. 확률은 $\\frac{6}{16}=\\frac{3}{8}$입니다."
+  },
+  {
+    "type": "mc",
+    "q": "어느 지역에서 비가 온 다음 날 비가 오지 않을 확률은 $\\frac{3}{5}$이고, 비가 오지 않은 다음 날 비가 올 확률은 $\\frac{1}{4}$이라고 한다. 금요일에 비가 오지 않았을 때, 일요일에 비가 올 확률은?",
+    "options": [
+      "19/80",
+      "1/4",
+      "23/80",
+      "3/10",
+      "7/20"
+    ],
+    "answer": 3,
+    "explanation": "토요일에 비가 오고 일요일에도 비가 올 확률은 $\\frac{1}{4}\\times\\left(1-\\frac{3}{5}\\right)=\\frac{1}{4}\\times\\frac{2}{5}=\\frac{1}{10}$입니다. 토요일에 비가 오지 않고 일요일에 비가 올 확률은 $\\frac{3}{4}\\times\\frac{1}{4}=\\frac{3}{16}$입니다. 두 경우는 동시에 일어나지 않으므로 $\\frac{1}{10}+\\frac{3}{16}=\\frac{23}{80}$입니다."
+  },
+  {
+    "type": "short",
+    "q": "서로 다른 두 개의 주사위 A, B를 동시에 던져 나온 눈의 수를 각각 $a$, $b$라 할 때, 일차방정식 $ax=b$의 해가 정수일 확률을 기약분수로 구하시오. (예: 3/8)",
+    "answers": [
+      "7/18",
+      "14/36"
+    ],
+    "explanation": "$x=\\frac{b}{a}$가 정수이려면 $b$가 $a$의 배수이어야 합니다. $a=1$일 때 6가지, $a=2$일 때 (2, 4, 6) 3가지, $a=3$일 때 (3, 6) 2가지, $a=4,5,6$일 때 각각 1가지이므로 모두 $6+3+2+1+1+1=14$가지입니다. 확률은 $\\frac{14}{36}=\\frac{7}{18}$입니다."
+  },
+  {
+    "type": "mc",
+    "q": "1부터 50까지의 자연수가 각각 적힌 50장의 카드에서 한 장을 임의로 뽑을 때, 6의 배수 또는 8의 배수가 적힌 카드가 나올 확률은?",
+    "options": [
+      "7/25",
+      "6/25",
+      "1/5",
+      "4/25",
+      "3/10"
+    ],
+    "answer": 2,
+    "explanation": "6의 배수는 8개, 8의 배수는 6개이지만 두 사건은 동시에 일어날 수 있습니다. 6과 8의 공배수인 24의 배수 24, 48이 두 번 세어지므로 경우의 수는 $8+6-2=12$이고, 확률은 $\\frac{12}{50}=\\frac{6}{25}$입니다. 두 확률을 그냥 더하면 공배수를 중복해서 세게 되어 틀립니다."
+  },
+  {
+    "type": "mc",
+    "q": "여러 가지 사각형에 대한 설명 중 옳은 것은?",
+    "options": [
+      "두 대각선이 서로 수직인 평행사변형은 마름모이다",
+      "두 대각선의 길이가 같은 사각형은 직사각형이다",
+      "한 쌍의 대변이 평행하고 다른 한 쌍의 대변의 길이가 같은 사각형은 평행사변형이다",
+      "네 각의 크기가 같은 마름모는 직사각형이지만 정사각형은 아니다",
+      "두 대각선이 서로 수직이등분하는 사각형은 정사각형이다"
+    ],
+    "answer": 1,
+    "explanation": "평행사변형의 두 대각선은 서로를 이등분하므로 수직이면 수직이등분이 되어 네 변의 길이가 모두 같아지고 마름모입니다. 두 대각선의 길이만 같은 사각형은 등변사다리꼴일 수 있고, 한 쌍의 대변이 평행하고 다른 한 쌍의 대변의 길이가 같은 사각형도 등변사다리꼴이 될 수 있습니다. 네 각이 같은 마름모는 네 변과 네 각이 모두 같으므로 정사각형이고, 두 대각선이 수직이등분하는 사각형은 마름모입니다."
+  },
+  {
+    "type": "short",
+    "q": "정사각형 ABCD의 두 대각선의 길이의 합이 20 cm일 때, 이 정사각형의 넓이는 몇 cm²인가? (숫자만 입력)",
+    "answers": [
+      "50"
+    ],
+    "explanation": "정사각형의 두 대각선은 길이가 같으므로 각각 10 cm입니다. 정사각형은 마름모이므로 넓이는 $\\frac{1}{2}\\times10\\times10=50$ cm²입니다."
+  },
+  {
+    "type": "short",
+    "q": "정사각형 ABCD의 내부에 점 E를 $\\triangle ABE$가 정삼각형이 되도록 잡았다. ∠DEC의 크기는 몇 도인가? (숫자만 입력)",
+    "answers": [
+      "150",
+      "150°",
+      "150도"
+    ],
+    "explanation": "$\\overline{AD}=\\overline{AB}=\\overline{AE}$이고 ∠DAE=90°-60°=30°이므로 $\\triangle ADE$는 이등변삼각형이고 ∠AED=(180°-30°)÷2=75°입니다. 같은 방법으로 ∠BEC=75°이고 ∠AEB=60°이므로 ∠DEC=360°-60°-75°-75°=150°입니다."
+  },
+  {
+    "type": "short",
+    "q": "넓이가 96 cm²인 직사각형 ABCD에서 변 BC의 중점을 M, 변 CD의 중점을 N이라 할 때, $\\triangle AMN$의 넓이는 몇 cm²인가? (숫자만 입력)",
+    "answers": [
+      "36"
+    ],
+    "explanation": "$\\overline{AB}=a$, $\\overline{BC}=b$라 하면 $ab=96$입니다. $\\triangle ABM=\\frac{1}{2}\\times a\\times\\frac{b}{2}=24$, $\\triangle ADN=\\frac{1}{2}\\times b\\times\\frac{a}{2}=24$, $\\triangle MCN=\\frac{1}{2}\\times\\frac{b}{2}\\times\\frac{a}{2}=12$입니다. 따라서 $\\triangle AMN=96-24-24-12=36$ cm²입니다."
+  }
+]
