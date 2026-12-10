@@ -255,17 +255,17 @@
   },
   {
     "type": "mc",
-    "q": "직사각형 $ABCD$의 내부에 한 점 $P$가 있다. $\\overline{PA}=3$, $\\overline{PB}=4$, $\\overline{PC}=5$일 때, $\\overline{PD}$의 길이는?",
+    "q": "직사각형 $ABCD$의 내부에 한 점 $P$가 있다. $\\overline{PA}=1$, $\\overline{PB}=4$, $\\overline{PC}=8$일 때, $\\overline{PD}$의 길이는?",
     "options": [
-      "$2\\sqrt{3}$",
-      "$3\\sqrt{2}$",
-      "$4$",
-      "$2\\sqrt{5}$",
-      "$5$"
+      "$2$",
+      "$7$",
+      "$6$",
+      "$5$",
+      "$8$"
     ],
     "answer": 2,
     "image": "data/math/img/q21.png",
-    "explanation": "직사각형 내부의 한 점 $P$에 대하여 $\\overline{PA}^{2}+\\overline{PC}^{2}=\\overline{PB}^{2}+\\overline{PD}^{2}$가 성립합니다. $9+25=16+\\overline{PD}^{2}$이므로 $\\overline{PD}^{2}=18$이고 $\\overline{PD}=3\\sqrt{2}$입니다."
+    "explanation": "직사각형 내부의 한 점 $P$에 대하여 $\\overline{PA}^{2}+\\overline{PC}^{2}=\\overline{PB}^{2}+\\overline{PD}^{2}$가 성립합니다. $1+64=16+\\overline{PD}^{2}$이므로 $\\overline{PD}^{2}=49$이고 $\\overline{PD}=7$입니다."
   },
   {
     "type": "mc",
