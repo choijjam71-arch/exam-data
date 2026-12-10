@@ -6,11 +6,6 @@
       "units": []
     },
     {
-      "name": "수학",
-      "exam": "data/smxg32hw00v/exam.json",
-      "units": []
-    },
-    {
       "name": "과학",
       "exam": "data/smxg3380qwm/exam.json",
       "units": []
