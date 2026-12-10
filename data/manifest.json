@@ -2,32 +2,32 @@
   "subjects": [
     {
       "name": "국어",
-      "exam": "data/smxg31etegb/exam.json",
+      "exam": "data/korean/exam.json",
       "units": []
     },
     {
       "name": "과학",
-      "exam": "data/smxg3380qwm/exam.json",
+      "exam": "data/science/exam.json",
       "units": []
     },
     {
       "name": "역사",
-      "exam": "data/smxg33xmau3/exam.json",
+      "exam": "data/history/exam.json",
       "units": []
     },
     {
       "name": "영어",
-      "exam": "data/smxg34w2272/exam.json",
+      "exam": "data/english/exam.json",
       "units": []
     },
     {
       "name": "사회",
-      "exam": "data/smxg35q1a9r/exam.json",
+      "exam": "data/social/exam.json",
       "units": []
     },
     {
       "name": "수학",
-      "exam": "data/smxh7440ik4/exam.json",
+      "exam": "data/math/exam.json",
       "units": []
     }
   ]
