@@ -1,11 +1,6 @@
 {
   "subjects": [
     {
-      "name": "역사",
-      "exam": "data/history/exam.json",
-      "units": []
-    },
-    {
       "name": "영어",
       "exam": "data/english/exam.json",
       "units": []
